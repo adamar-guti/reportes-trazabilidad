@@ -1,0 +1,18 @@
+# Datos sensibles del hospital: NUNCA se suben a GitHub
+*.xlsx
+*.xls
+*.xlsm
+~$*
+
+# Salidas generadas (reportes y ejecutable)
+reportes/
+dist/
+build/
+
+# Imágenes locales de revisión
+*.png
+*.jpg
+
+# Python
+__pycache__/
+*.pyc
